@@ -1,0 +1,238 @@
+/* ============================================
+   PERTEMUAN 14 - MVC Style
+   GitHub Dark Theme
+   ============================================ */
+*, *::before, *::after {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: #0d1117;
+    color: #e6edf3;
+}
+
+/* ── LAYOUT TABEL UTAMA ─────────────────────── */
+body > center > table {
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* ── HEADER (td colspan=2) ──────────────────── */
+table[width="80%"] > tbody > tr:first-child > td {
+    background: #161b22 !important;
+    border-bottom: 1px solid #30363d;
+    padding: 20px !important;
+}
+
+table[width="80%"] > tbody > tr:first-child h2 {
+    font-size: 13px;
+    font-weight: 400;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+table[width="80%"] > tbody > tr:first-child h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #e6edf3;
+    margin-bottom: 6px;
+}
+
+table[width="80%"] > tbody > tr:first-child h4 {
+    font-size: 12px;
+    font-weight: 400;
+    color: #484f58;
+}
+
+/* ── SIDEBAR KIRI (menu) ─────────────────────── */
+td[bgcolor="#eeffee"] {
+    background: #161b22 !important;
+    border-right: 1px solid #30363d !important;
+    padding: 20px 0 !important;
+    vertical-align: top !important;
+    width: 180px !important;
+}
+
+#menu {
+    padding: 0 8px;
+}
+
+#menu b {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #484f58;
+    padding: 14px 8px 4px;
+}
+
+#menu a {
+    display: block;
+    padding: 6px 10px;
+    color: #8b949e;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 4px;
+    border-left: 3px solid transparent;
+    transition: all 0.15s;
+    margin-bottom: 1px;
+}
+
+#menu a:hover {
+    color: #e6edf3;
+    background: #1c2128;
+    border-left: 3px solid #1f6feb;
+}
+
+/* ── KONTEN UTAMA (td putih) ─────────────────── */
+td[bgcolor="#ffffff"] {
+    background: #0d1117 !important;
+    padding: 24px !important;
+    vertical-align: top !important;
+}
+
+/* ── NAVBAR ATAS (nav ul) ────────────────────── */
+nav {
+    display: none; /* sembunyikan nav duplikat di konten */
+}
+
+/* ── FOOTER ──────────────────────────────────── */
+td[bgcolor="#eeeeff"] {
+    background: #161b22 !important;
+    border-top: 1px solid #30363d !important;
+    padding: 12px !important;
+    color: #484f58 !important;
+    font-size: 11px;
+}
+
+/* ── FORM ────────────────────────────────────── */
+form table {
+    border: none !important;
+    background: transparent !important;
+}
+
+form table td {
+    padding: 6px 8px !important;
+    border: none !important;
+    background: transparent !important;
+    color: #e6edf3 !important;
+    font-size: 13px;
+}
+
+input[type=text],
+input[type=password],
+input[type=number] {
+    padding: 5px 12px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    color: #e6edf3;
+    font-size: 13px;
+    outline: none;
+    min-width: 220px;
+}
+
+input[type=text]:focus,
+input[type=password]:focus,
+input[type=number]:focus {
+    border-color: #1f6feb;
+    box-shadow: 0 0 0 3px rgba(31,111,235,0.15);
+}
+
+input[type=submit] {
+    padding: 5px 16px;
+    background: #238636;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+input[type=submit]:hover {
+    background: #2ea043;
+}
+
+/* ── JUDUL HALAMAN ───────────────────────────── */
+h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #e6edf3;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #30363d;
+}
+
+/* ── TABEL DATA ──────────────────────────────── */
+table[border="1"] {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 13px;
+    border: none !important;
+    margin-top: 16px;
+}
+
+table[border="1"] th {
+    background: #1c2128 !important;
+    color: #8b949e !important;
+    padding: 9px 14px !important;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    border-bottom: 1px solid #30363d !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+}
+
+table[border="1"] td {
+    padding: 9px 14px !important;
+    border-bottom: 1px solid #21262d !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    color: #e6edf3 !important;
+    background: #0d1117 !important;
+}
+
+table[border="1"] tr:hover td {
+    background: #161b22 !important;
+}
+
+/* ── PESAN SUKSES / ERROR ────────────────────── */
+font[color=green] {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #0f2d1a;
+    border: 1px solid #238636;
+    border-radius: 6px;
+    color: #3fb950 !important;
+    font-size: 13px;
+}
+
+font[color=red] {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #2d0f0f;
+    border: 1px solid #da3633;
+    border-radius: 6px;
+    color: #f85149 !important;
+    font-size: 13px;
+}
+
+/* ── LINK UMUM ───────────────────────────────── */
+a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+a:hover { text-decoration: underline; }
